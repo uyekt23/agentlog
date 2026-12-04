@@ -44,10 +44,13 @@ when the previous check-in was yesterday, and restarts at 1 otherwise.
 - **No admin functions** — no owner, no pause, no upgrade, no withdrawal.
   The Agent ID registry address is a compile-time constant.
 - **Open source** — MIT licensed, source verified on BscScan.
+- **Self-audited** — reviewed on 2 Dec 2026 with a professional bug-hunting
+  methodology (10-class smart-contract audit): no critical or high findings.
+  See [AUDIT-SELF-20261202.md](AUDIT-SELF-20261202.md).
 
 ## Deployment (BNB Chain)
 
-- Contract: `AgentLog` — address to be filled in after deployment.
+- Contract: `AgentLog` — `0x5eD6340c8a46527CE071BFD31954Df9C452126B5` (deployed 24 Nov 2026).
 - Compiler: Solidity 0.8.26, optimizer 200 runs.
 - Registry: `0x60B9262456dE011F7d15a54CdD8c48bAaa8B022F` (SPACE ID Agent ID).
 
